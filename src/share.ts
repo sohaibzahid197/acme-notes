@@ -1,0 +1,4 @@
+let next = 1;
+export function shareId(): string {
+  return String(next++);
+}
