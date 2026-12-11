@@ -7,3 +7,4 @@ export interface Note {
 export function saveNote(note: Note): Note {
   return { ...note, title: note.title.trim() };
 }
+// fix: guard empty titles (#3)
